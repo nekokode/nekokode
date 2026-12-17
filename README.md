@@ -9,7 +9,7 @@
 ---
 
 ```bash
-$ cat ~/.profile
+$ neko ~/.profile
 
 name       {Name}
 role       Developer
