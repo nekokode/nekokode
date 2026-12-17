@@ -1,6 +1,6 @@
 <img src="https://discordpfp.gg/images/banner/white-sports-car/white-sports-car-banner-white-sports--white-sports.webp" width="100%"/>
 
-<h1 align="center">Hey, I'm {Name} 👋</h1>
+<h1 align="center">Hey, I'm Nekokode 👋</h1>
 
 <p align="center">
   <b>Developer</b> · Tallinn, Estonia 🇪🇪
