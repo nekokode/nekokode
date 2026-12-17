@@ -1,5 +1,5 @@
 <!-- Баннер с анимацией -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Привет,%20я%20{ИМЯ}!&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35" width="100%"/>
+<img src="https://discordpfp.gg/images/banner/white-sports-car/white-sports-car-banner-white-sports--white-sports.webp" width="100%"/>
 
 <!-- Печатающийся текст -->
 <p align="center">
